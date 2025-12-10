@@ -86,10 +86,10 @@ When analyzing the data by race/ethnicity, the average percentages remain simila
 - **Hawaiian/Pacific Islanders** had the **highest** percentage of **obese/overweight**  students from **2017 to 2023**, peaking in **2021** with **22%**. **American Indian/Alaska Native, Hispanic, and Non-Hispanic Black** students were not far behind with **21%, 20%, and 19%** respectively.
 
 **Trend of Fruit/Vegetable Consumption**
-- Majority of groups experienced an **increase** in lack of proper nutrition from **2001 to 2023**. 
+- Majority of groups experienced an **increase** in **lack of proper nutrition** from **2001 to 2023**. 
 - The **Hawaiian/Pacific Islander** group was the only one that did not show a consistent increase over time. This group experienced dramatic changes, dropping to its lowest point of **34%** in **2013**, rising significantly to **46%** in **2015**, and then declining again to one of the lower levels in **2023** with **41%**.
 - **Non-Hispanic Black** students had the **highest percentages** across all years, while **Asian** students consistently had the **lowest**.  
-- **Correlation with Obesity/Weight Status:** Both categories have a **positive correlation** with each other as the overall average percentage of **obese/overweight** students **rises** when the **lack of fruit/vegetables intake** also **increases**.
+- **Correlation with Obesity/Weight Status:** Both categories have a **positive correlation** with each other as the overall average percentage of **obese/overweight** students **rises** when the **lack of fruit/vegetable intake** also **increases**.
 
 **Trend of Physical Activity/Education Engagement**
 - Most of the groups experienced a **decline** in engagement in moderate **physical activity/education** from **2001 to 2023**.
@@ -152,10 +152,8 @@ Since **25%** of students are not involved in daily physical activity/education 
     **Expected Impact**: Gamifying physical activity, especially with prizes, can create a healthier and motivating environment for students which will result in an increase of physical activity. 
 
 ## Notes & Other Caveats
-- Any rows that didn't include data values were removed as they brought no meaningful insights. The Hawaiian/Pacific Islander had no data values for 2003, which affected the flow of the line chart for this group. Because the values of 2001 could not connect to another point, the values for this year weren't displayed. The actual values of 2001 for this group were:
-  - 9.8% for the obesity/overweight line chart
-  - 41.8% for the lack of fruit/vegetables line chart
-  - 35.1% for the physical activity/education line chart
+- Rows that didn't include data values were removed as they brought no meaningful insights. As a result, the Hawaiian/Pacific Islander group had no data values for 2003 across all line charts when analyzing the data by race/ethnicity. To show the group's continuous trend, the values for 2001 and 2005 were connected to avoid any gaps. 
+
 - Certain records that had a location_description of "Tennessee" and location_abbr of "TN" but had the lat/lon coordinates of location_description of "South Dakota" in the location_Dim table, were set to null as it was uncertain if the record took place in Tennessee or South Dakota. 
 - The Sugary Drinks category was excluded from the analysis as this category did not have data values for the years 2001, 2003, and 2005 of the study.
 ## Tools & Resources Used
